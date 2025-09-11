@@ -1,0 +1,208 @@
+{
+  "boxTitle": "测试李去哪",
+  "bannerList": [
+    {
+      "activeId": null,
+      "activeName": "新品推荐",
+      "activeImg": "http://image.liwuhez.com/gift/20230824/f422a5e91f24423aba9340f5a6a79899.jpg",
+      "activeFloor": 1,
+      "activeJump": 1,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": 68680,
+      "mallActiveId": 81
+    },
+    {
+      "activeId": null,
+      "activeName": "防暑降温",
+      "activeImg": "http://image.liwuhez.com/gift/20240611/639cddddde934527b0111a5fa93cfef6.jpg",
+      "activeFloor": 1,
+      "activeJump": 3,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": null,
+      "mallActiveId": 105
+    },
+    {
+      "activeId": null,
+      "activeName": "月圆中秋夜",
+      "activeImg": "http://image.liwuhez.com/gift/20240814/c02f40cddec248f19d123b408e083dd9.png",
+      "activeFloor": 1,
+      "activeJump": 3,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": null,
+      "mallActiveId": 111
+    }
+  ],
+  "boxUsablePrice": 100.0,
+  "backPath": "http://image.liwuhez.com/gift/20220119/0fe3045ae83a483c8ef188d00e1eef8a.png",
+  "sixList": {
+    "activeId": null,
+    "activeName": "好物",
+    "activeImg": "http://image.liwuhez.com/gift/20211209/9988b747566c40ff851856781975579e.png",
+    "activeFloor": 6,
+    "activeJump": 3,
+    "activeExtendImg": null,
+    "goodsId": null,
+    "activeGoodsList": null,
+    "mallGoodsId": 12886,
+    "mallActiveId": 7
+  },
+  "twoList": [
+    {
+      "activeId": null,
+      "activeName": "好物推荐",
+      "activeImg": "http://image.liwuhez.com/gift/20220822/7ed42686281740d8b9ec41cdabad37d5.png",
+      "activeFloor": 2,
+      "activeJump": 2,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": 17429,
+      "mallActiveId": 22
+    },
+    {
+      "activeId": null,
+      "activeName": "生日福利",
+      "activeImg": "http://image.liwuhez.com/gift/20220822/6c24038eb23245b68755d7be94617dad.png",
+      "activeFloor": 2,
+      "activeJump": 2,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": 18294,
+      "mallActiveId": 21
+    },
+    {
+      "activeId": null,
+      "activeName": "热卖榜单",
+      "activeImg": "http://image.liwuhez.com/gift/20220822/b9d6254d46d74203898c1b7652063780.png",
+      "activeFloor": 2,
+      "activeJump": 2,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": 17142,
+      "mallActiveId": 19
+    }
+  ],
+  "thrList": [
+    {
+      "activeId": null,
+      "activeName": "测试2",
+      "activeImg": "http://image.liwuhez.com/gift/20240905/04bf79604f3d40cea949e62150e98bb6.png",
+      "activeFloor": 3,
+      "activeJump": 2,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": null,
+      "mallActiveId": 113
+    },
+    {
+      "activeId": null,
+      "activeName": "测试",
+      "activeImg": "http://image.liwuhez.com/gift/20240905/86038abb53774ff395c70ca47a1233e1.jpg",
+      "activeFloor": 3,
+      "activeJump": 3,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": null,
+      "mallGoodsId": null,
+      "mallActiveId": 112
+    }
+  ],
+  "fourList": [
+    {
+      "activeId": null,
+      "activeName": "乡村振兴  爱心助农",
+      "activeImg": "http://image.liwuhez.com/gift/20211209/702c683b83634c258120d91d5b9f8fc5.png",
+      "activeFloor": 4,
+      "activeJump": 2,
+      "activeExtendImg": null,
+      "goodsId": null,
+      "activeGoodsList": [
+        {
+          "activeId": null,
+          "goodsId": null,
+          "goodsName": "扶贫·皖南山林散养土鸡蛋60枚家庭装",
+          "goodsNo": null,
+          "goodsPrice": 140.0,
+          "goodsUrl": "http://image.liwuhez.com/gift/20221008/a87ead6e7bf34b93b15d3ad752d3d7e8.png",
+          "introduce": null,
+          "moreUrl": null,
+          "goodsStock": 629,
+          "detailUrl": null,
+          "isSupport": null,
+          "regionIds": null,
+          "deliveryRemark": null,
+          "regionStr": null,
+          "regionName": null,
+          "goodsParcel": 0,
+          "mallGoodsId": 17142,
+          "orderSendType": null,
+          "connectStatus": null,
+          "goodsHint": null
+        },
+        {
+          "activeId": null,
+          "goodsId": null,
+          "goodsName": "姚朵朵朵朵花粥礼盒1600g",
+          "goodsNo": null,
+          "goodsPrice": 99.0,
+          "goodsUrl": "http://image.liwuhez.com/gift/20220613/0e96e9d2284a433aa1521fad52b7a830.jpg",
+          "introduce": null,
+          "moreUrl": null,
+          "goodsStock": 863,
+          "detailUrl": null,
+          "isSupport": null,
+          "regionIds": null,
+          "deliveryRemark": null,
+          "regionStr": null,
+          "regionName": null,
+          "goodsParcel": 0,
+          "mallGoodsId": 15341,
+          "orderSendType": null,
+          "connectStatus": null,
+          "goodsHint": null
+        },
+        {
+          "activeId": null,
+          "goodsId": null,
+          "goodsName": "艾谷 爱心助农大礼包2650g",
+          "goodsNo": null,
+          "goodsPrice": 150.0,
+          "goodsUrl": "http://image.liwuhez.com/gift/20210422/b653a542b73f4faa9b55cc84a56d2138.jpg",
+          "introduce": null,
+          "moreUrl": null,
+          "goodsStock": 968,
+          "detailUrl": null,
+          "isSupport": null,
+          "regionIds": null,
+          "deliveryRemark": null,
+          "regionStr": null,
+          "regionName": null,
+          "goodsParcel": 0,
+          "mallGoodsId": 13847,
+          "orderSendType": null,
+          "connectStatus": null,
+          "goodsHint": null
+        }
+      ],
+      "mallGoodsId": 17142,
+      "mallActiveId": 8
+    }
+  ],
+  "limitTimeStr": "2024-09-30",
+  "notice": {
+    "noticeId": 1,
+    "title": "通知",
+    "content": "尊敬的客户：客服热线4008005928、021-64689220或021-64689221~",
+    "bannerUrl": null,
+    "bannerPosition": null
+  }
+}

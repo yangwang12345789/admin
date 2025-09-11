@@ -1,0 +1,152 @@
+export const columns = [
+  {
+    type: 'selection',
+    fixed: 'left'
+  },
+  {
+    name: 'name',
+    label: '我是名称名称',
+    search: true,
+    searchType: 'input',
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'boxPrice',
+    label: '单品库存',
+    search: true,
+    hidden: true,
+    searchType: 'input-range',
+    attrs: {
+      placeholder: '最小值'
+    }
+  },
+  {
+    name: 'age',
+    label: '年龄',
+    align: 'right',
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'sex',
+    label: '性别',
+    slot: true,
+    search: true,
+    options: [
+      {
+        value: 1,
+        label: '男'
+      },
+      {
+        value: 0,
+        label: '女'
+      }
+    ],
+    searchType: 'select',
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'price',
+    label: '价格',
+    search: true,
+    sortable: true,
+    searchType: 'checkbox',
+    attrs: {
+      placeholder: '请输入'
+    },
+    options: [
+      {
+        value: 1,
+        label: 'A'
+      },
+      {
+        value: 0,
+        label: 'B'
+      }
+    ]
+  },
+  {
+    name: 'admin',
+    label: '账号',
+    search: true,
+    searchType: 'radio',
+    attrs: {
+      placeholder: '请输入'
+    },
+    options: [
+      {
+        value: 1,
+        label: 'A'
+      },
+      {
+        value: 0,
+        label: 'B'
+      }
+    ]
+  },
+
+  {
+    name: 'date',
+    label: '日期',
+    sorter: true,
+    search: true,
+    searchType: 'date-picker',
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'datetimerange',
+    label: '时间范围',
+    sorter: true,
+    search: true,
+    searchType: 'date-time-range',
+    span: {
+      big: 6,
+      middle: 8,
+      small: 12
+    },
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'daterange',
+    label: '日期范围',
+    sorter: true,
+    search: true,
+    searchType: 'date-range',
+    span: {
+      big: 6,
+      middle: 8,
+      small: 12
+    },
+    attrs: {
+      placeholder: '请输入'
+    }
+  },
+  {
+    name: 'province',
+    label: '省份'
+  },
+  {
+    name: 'city',
+    label: '城市'
+  },
+  {
+    name: 'zip',
+    label: '邮编'
+  },
+  {
+    name: 'operation',
+    slot: true,
+    fixed: 'right',
+    label: '操作',
+    width: 200
+  }
+]

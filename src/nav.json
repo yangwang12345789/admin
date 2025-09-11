@@ -1,0 +1,2852 @@
+{
+  "data": [
+    {
+      "redirect": "/system/user/index",
+      "hidden": false,
+      "orderNum": 0,
+      "type": 0,
+      "parentId": 0,
+      "path": "/system",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 1,
+          "path": "department",
+          "component": "system/dept/index",
+          "parentName": null,
+          "meta": {
+            "icon": "tree-table",
+            "title": "部门管理"
+          },
+          "name": "Department",
+          "menuId": 3,
+          "perms": ""
+        },
+        {
+          "redirect": "",
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 1,
+          "path": "user",
+          "component": "system/user/index",
+          "parentName": null,
+          "meta": {
+            "icon": "user",
+            "title": "用户管理"
+          },
+          "name": "User",
+          "menuId": 2,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 1,
+          "path": "role",
+          "component": "system/role/index",
+          "parentName": null,
+          "meta": {
+            "icon": "peoples",
+            "title": "角色管理"
+          },
+          "name": "Role",
+          "menuId": 4,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 1,
+          "path": "menu",
+          "component": "system/menu/index",
+          "parentName": null,
+          "meta": {
+            "icon": "list",
+            "title": "菜单管理"
+          },
+          "name": "Menu",
+          "menuId": 5,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 1,
+          "path": "log",
+          "component": "system/log/index",
+          "parentName": null,
+          "meta": {
+            "icon": "documentation",
+            "title": "系统日志"
+          },
+          "name": "Log",
+          "menuId": 6,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 1,
+          "path": "centerLog",
+          "component": "system/centerLog/index",
+          "parentName": null,
+          "meta": {
+            "icon": "excel",
+            "title": "中台系统日志"
+          },
+          "name": "CenterLog",
+          "menuId": 699,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 1,
+          "path": "job",
+          "component": "system/job/index",
+          "parentName": null,
+          "meta": {
+            "icon": "job",
+            "title": "定时任务"
+          },
+          "name": "SystemJob",
+          "menuId": 700,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 1,
+          "path": "smsRecord",
+          "component": "system/smsRecord/index",
+          "parentName": null,
+          "meta": {
+            "icon": "message",
+            "title": "短信发送记录"
+          },
+          "name": "SmsRecord",
+          "menuId": 701,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "system",
+        "title": "系统管理"
+      },
+      "name": "System",
+      "menuId": 1,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 1,
+      "type": 0,
+      "parentId": 0,
+      "path": "/project",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 389,
+          "path": "order",
+          "component": "project/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "项目订单"
+          },
+          "name": "ProjectList",
+          "menuId": 390,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 389,
+          "path": "detail",
+          "component": "project/order/detail",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "项目详情"
+          },
+          "name": "ProjectDetail",
+          "menuId": 391,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 389,
+          "path": "changeGoodsRecord",
+          "component": "project/changeGoodsRecord/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "项目商品变更记录"
+          },
+          "name": "ProjectGoodsRecordList",
+          "menuId": 907,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 389,
+          "path": "bill",
+          "component": "project/bill/index",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "发票列表"
+          },
+          "name": "ProjectBill",
+          "menuId": 494,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 389,
+          "path": "statistical",
+          "component": "project/order/statistical",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "项目统计数据"
+          },
+          "name": "ProjectStatistical",
+          "menuId": 733,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 389,
+          "path": "purchaseOrder",
+          "component": "project/purchaseOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "线下采购订单"
+          },
+          "name": "PurchaseOrderList",
+          "menuId": 816,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 389,
+          "path": "purchaseOrderDetail",
+          "component": "project/purchaseOrder/detail",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "采购订单"
+          },
+          "name": "PurchaseOrderDetail",
+          "menuId": 817,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 389,
+          "path": "prepayOrder",
+          "component": "project/prepayOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "线下预付款单"
+          },
+          "name": "PrepayOrderList",
+          "menuId": 932,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 389,
+          "path": "prepayOrderDetail",
+          "component": "project/prepayOrder/detail",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "生成预付款申请单"
+          },
+          "name": "PrepayOrderDetail",
+          "menuId": 933,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 389,
+          "path": "deliveryOrder",
+          "component": "project/deliveryOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "线下发货订单"
+          },
+          "name": "DeliveryOrder",
+          "menuId": 818,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 10,
+          "type": 1,
+          "parentId": 389,
+          "path": "giftPreBuild",
+          "component": "project/giftBuild/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券预生成审核"
+          },
+          "name": "GiftBuildList",
+          "menuId": 942,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 11,
+          "type": 1,
+          "parentId": 389,
+          "path": "receipt",
+          "component": "project/receipt/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "项目收款记录"
+          },
+          "name": "ProjectReceiptList",
+          "menuId": 949,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "build",
+        "title": "项目管理"
+      },
+      "name": "Project",
+      "menuId": 389,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 2,
+      "type": 0,
+      "parentId": 0,
+      "path": "/business",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 12,
+          "type": 1,
+          "parentId": 290,
+          "path": "supplier",
+          "component": "business/supplier/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "供应商管理"
+          },
+          "name": "Supplier",
+          "menuId": 347,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "peoples",
+        "title": "商家管理"
+      },
+      "name": "Business",
+      "menuId": 290,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 3,
+      "type": 0,
+      "parentId": 0,
+      "path": "/goods",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 353,
+          "path": "goods",
+          "component": "goods/goods/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品管理"
+          },
+          "name": "GoodsList",
+          "menuId": 291,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 353,
+          "path": "detail",
+          "component": "goods/goods/detail",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "商品详情"
+          },
+          "name": "GoodsDetail",
+          "menuId": 298,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 353,
+          "path": "goodsParcel",
+          "component": "goods/goodsParcel/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "组合品管理"
+          },
+          "name": "GoodsParcelList",
+          "menuId": 746,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 353,
+          "path": "goodsParcelDetail",
+          "component": "goods/goodsParcel/goodsDetail",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "组合品详情"
+          },
+          "name": "GoodsParcelDetail",
+          "menuId": 753,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 353,
+          "path": "brand",
+          "component": "goods/brand/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "品牌管理"
+          },
+          "name": "Brand",
+          "menuId": 299,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 353,
+          "path": "category",
+          "component": "goods/category/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "分类管理"
+          },
+          "name": "Category",
+          "menuId": 303,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 353,
+          "path": "cardTemp",
+          "component": "goods/cardTemp/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "电子券管理"
+          },
+          "name": "CardTemp",
+          "menuId": 317,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 353,
+          "path": "card",
+          "component": "goods/cardTemp/card",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "电子券录入"
+          },
+          "name": "Card",
+          "menuId": 322,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 353,
+          "path": "mallGoods",
+          "component": "goods/goods/mallGoods",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "商城情况"
+          },
+          "name": "GoodsMall",
+          "menuId": 372,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 10,
+          "type": 1,
+          "parentId": 353,
+          "path": "goodsPackage",
+          "component": "goods/goods/goodsPackage",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "套餐情况"
+          },
+          "name": "GoodsPackage",
+          "menuId": 373,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 11,
+          "type": 1,
+          "parentId": 353,
+          "path": "changeRecord",
+          "component": "goods/changeRecord/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品变更申请记录"
+          },
+          "name": "ChangeGoodsRecordList",
+          "menuId": 915,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 12,
+          "type": 1,
+          "parentId": 353,
+          "path": "inventory",
+          "component": "goods/inventory/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "库存商品管理"
+          },
+          "name": "Inventory",
+          "menuId": 995,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 13,
+          "type": 1,
+          "parentId": 353,
+          "path": "jiKeYun",
+          "component": "goods/jiKeYun/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "吉客云匹配商品"
+          },
+          "name": "JiKeYun",
+          "menuId": 1007,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "theme",
+        "title": "商品管理"
+      },
+      "name": "Goods",
+      "menuId": 353,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 5,
+      "type": 0,
+      "parentId": 0,
+      "path": "/order",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 355,
+          "path": "order",
+          "component": "order/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "订单发货管理"
+          },
+          "name": "OrderList",
+          "menuId": 292,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 355,
+          "path": "redeemOrder",
+          "component": "order/redeemOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "兑换订单管理"
+          },
+          "name": "RedeemOrder",
+          "menuId": 293,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 355,
+          "path": "account",
+          "component": "order/account/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "订单对账管理"
+          },
+          "name": "Account",
+          "menuId": 374,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 355,
+          "path": "afterSale",
+          "component": "order/afterSale/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "订单售后管理"
+          },
+          "name": "AfterSale",
+          "menuId": 375,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 355,
+          "path": "record",
+          "component": "order/order/record",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "商品变更记录"
+          },
+          "name": "orderGoodsRecord",
+          "menuId": 640,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 355,
+          "path": "goodsOrder",
+          "component": "order/goodsOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品订单管理"
+          },
+          "name": "OrderGoodsOrder",
+          "menuId": 708,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 355,
+          "path": "salesOrder",
+          "component": "order/salesOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "销售售后订单"
+          },
+          "name": "SalesAfterSale",
+          "menuId": 899,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 355,
+          "path": "jiKeYunOrder",
+          "component": "order/jiKeYunOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "吉客云推送订单"
+          },
+          "name": "JiKeYunOrder",
+          "menuId": 1013,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "documentation",
+        "title": "订单中心"
+      },
+      "name": "Order",
+      "menuId": 355,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 6,
+      "type": 0,
+      "parentId": 0,
+      "path": "/gift",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 356,
+          "path": "cardData",
+          "component": "gift/cardData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券数据"
+          },
+          "name": "CardData",
+          "menuId": 371,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 356,
+          "path": "limitLog",
+          "component": "gift/giftCard/limitLog",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "礼券延期记录"
+          },
+          "name": "CardLimitLog",
+          "menuId": 731,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 356,
+          "path": "giftCard",
+          "component": "gift/giftCard/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券管理"
+          },
+          "name": "GiftCard",
+          "menuId": 336,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 10,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupons",
+          "component": "gift/giftCard/coupons",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "礼券列表"
+          },
+          "name": "Coupons",
+          "menuId": 341,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 11,
+          "type": 1,
+          "parentId": 356,
+          "path": "sampleCard",
+          "component": "gift/sampleCard/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "样卡管理"
+          },
+          "name": "SampleCard",
+          "menuId": 345,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 356,
+          "path": "giftSearch",
+          "component": "gift/search/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券查询"
+          },
+          "name": "GiftSearch",
+          "menuId": 370,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 13,
+          "type": 1,
+          "parentId": 356,
+          "path": "boundCard",
+          "component": "gift/boundCard/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券绑定管理"
+          },
+          "name": "BoundCard",
+          "menuId": 575,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 14,
+          "type": 1,
+          "parentId": 356,
+          "path": "unRelevance",
+          "component": "gift/unRelevance/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "未关联礼券管理"
+          },
+          "name": "UnRelevance",
+          "menuId": 579,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon",
+          "component": "gift/coupon/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券商城管理"
+          },
+          "name": "Coupon",
+          "menuId": 328,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 356,
+          "path": "overdue",
+          "component": "gift/overdue/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "逾期商城"
+          },
+          "name": "Overdue",
+          "menuId": 328,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/giftOrder",
+          "component": "gift/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券订单管理"
+          },
+          "name": "GiftOrder",
+          "menuId": 328,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/mallGoods",
+          "component": "gift/coupon/mallGoods",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "商品配置"
+          },
+          "name": "MallCouponGoods",
+          "menuId": 335,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/gift",
+          "component": "gift/coupon/gift",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "查看礼券"
+          },
+          "name": "MallCouponGift",
+          "menuId": 335,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/activity",
+          "component": "gift/coupon/activity",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "活动配置预览"
+          },
+          "name": "Activity",
+          "menuId": 335,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/active",
+          "component": "gift/coupon/active",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "活动配置"
+          },
+          "name": "MallCouponActive",
+          "menuId": 335,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "active",
+          "component": "gift/active/index",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "活动详情商品列表"
+          },
+          "name": "GiftActive",
+          "menuId": 335,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 356,
+          "path": "coupon/goodsDetail",
+          "component": "gift/coupon/goodsDetail",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "商城商品详情"
+          },
+          "name": "MallGoodsDetail",
+          "menuId": 7390,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "clipboard",
+        "title": "礼券提领管理"
+      },
+      "name": "Gift",
+      "menuId": 356,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 7,
+      "type": 0,
+      "parentId": 0,
+      "path": "/basic",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 361,
+          "path": "customer",
+          "component": "basic/customer/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "客户信息"
+          },
+          "name": "Customer",
+          "menuId": 362,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 361,
+          "path": "country",
+          "component": "basic/country/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "国家管理"
+          },
+          "name": "Country",
+          "menuId": 362,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 361,
+          "path": "platform",
+          "component": "basic/platform/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "平台管理"
+          },
+          "name": "Platform",
+          "menuId": 487,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 361,
+          "path": "category",
+          "component": "basic/category/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "主营类目管理"
+          },
+          "name": "BasicCategory",
+          "menuId": 517,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 361,
+          "path": "notice",
+          "component": "basic/notice/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "消息公告"
+          },
+          "name": "Notice",
+          "menuId": 363,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 361,
+          "path": "defaultImg",
+          "component": "basic/defaultImg/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "默认图配置"
+          },
+          "name": "DefaultImg",
+          "menuId": 634,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 361,
+          "path": "wxUser",
+          "component": "basic/wxUser/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "微信用户管理"
+          },
+          "name": "WxUser",
+          "menuId": 637,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 361,
+          "path": "discount",
+          "component": "basic/discount/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "系统数值配置"
+          },
+          "name": "Discount",
+          "menuId": 982,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 361,
+          "path": "audit",
+          "component": "basic/audit/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "业务审核配置"
+          },
+          "name": "Audit",
+          "menuId": 985,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "job",
+        "title": "基础配置"
+      },
+      "name": "Basic",
+      "menuId": 361,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 8,
+      "type": 0,
+      "parentId": 0,
+      "path": "/analyse",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 387,
+          "path": "goods",
+          "component": "analyse/goods/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品分析"
+          },
+          "name": "AnalyseGoods",
+          "menuId": 388,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 387,
+          "path": "afterSaleForm",
+          "component": "analyse/afterSale/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "订单客诉统计"
+          },
+          "name": "AfterSaleForm",
+          "menuId": 742,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 387,
+          "path": "goodsData",
+          "component": "analyse/goodsData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品数据报表"
+          },
+          "name": "GoodsDataReport",
+          "menuId": 841,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 387,
+          "path": "supplierData",
+          "component": "analyse/supplierData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "供应商数据报表"
+          },
+          "name": "SupplierDataReport",
+          "menuId": 844,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 387,
+          "path": "customerData",
+          "component": "analyse/customerData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "客户数据报表"
+          },
+          "name": "CustomerDataReport",
+          "menuId": 847,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 387,
+          "path": "operatorData",
+          "component": "analyse/operatorData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "运营数据报表"
+          },
+          "name": "OperatorDataReport",
+          "menuId": 850,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 387,
+          "path": "goodsOrderData",
+          "component": "analyse/goodsOrderData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品订单报表"
+          },
+          "name": "GoodsOrderDataReport",
+          "menuId": 853,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 387,
+          "path": "projectData",
+          "component": "analyse/projectData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "项目报表"
+          },
+          "name": "ProjectDataReport",
+          "menuId": 856,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 387,
+          "path": "salesData",
+          "component": "analyse/salesData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "销售报表"
+          },
+          "name": "SalesDataReport",
+          "menuId": 859,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 387,
+          "path": "purchaseData",
+          "component": "analyse/purchaseData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "采购业绩报表"
+          },
+          "name": "PurchaseDataReport",
+          "menuId": 862,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 387,
+          "path": "goodsInventoryReport",
+          "component": "analyse/goodsInventoryReport/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "数据报表"
+          },
+          "name": "GoodsInventoryReport",
+          "menuId": 980,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 10,
+          "type": 1,
+          "parentId": 387,
+          "path": "grossMargin",
+          "component": "analyse/grossMargin/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商城商品毛利率"
+          },
+          "name": "GrossMarginReport",
+          "menuId": 865,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 11,
+          "type": 1,
+          "parentId": 387,
+          "path": "purchaseGoodsData",
+          "component": "analyse/purchaseGoodsData/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "采购商品数据报表"
+          },
+          "name": "PurchaseGoodsDataReport",
+          "menuId": 926,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 12,
+          "type": 1,
+          "parentId": 387,
+          "path": "longTermUseReport",
+          "component": "analyse/longTermUseReport/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "不活跃商品统计"
+          },
+          "name": "LongTermUseReport",
+          "menuId": 992,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "monitor",
+        "title": "报表管理"
+      },
+      "name": "Analyse",
+      "menuId": 387,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 9,
+      "type": 0,
+      "parentId": 0,
+      "path": "/canteen",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 505,
+          "path": "client",
+          "component": "canteen/client/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "客户食堂管理"
+          },
+          "name": "Client",
+          "menuId": 506,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 505,
+          "path": "account",
+          "component": "canteen/account/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "食堂账户管理"
+          },
+          "name": "CanteenAccount",
+          "menuId": 507,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 505,
+          "path": "printBoxRecord",
+          "component": "canteen/printBoxRecord/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券打印记录"
+          },
+          "name": "PrintBoxRecord",
+          "menuId": 638,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 505,
+          "path": "canteenMall",
+          "component": "canteen/mall/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "食堂换购商城"
+          },
+          "name": "CanteenMall",
+          "menuId": 639,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 505,
+          "path": "redeemCard",
+          "component": "canteen/redeemCard/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "食堂换购礼券"
+          },
+          "name": "RedeemCard",
+          "menuId": 639,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 505,
+          "path": "canteenOrder",
+          "component": "canteen/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "食堂换购商品订单"
+          },
+          "name": "CanteenOrder",
+          "menuId": 640,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "list",
+        "title": "食堂换购"
+      },
+      "name": "Canteen",
+      "menuId": 505,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 10,
+      "type": 0,
+      "parentId": 0,
+      "path": "/points",
+      "component": "Layout",
+      "parentName": null,
+      "meta": {
+        "icon": "shopping",
+        "title": "申工社积分商城"
+      },
+      "name": "Points",
+      "menuId": 356,
+      "perms": "",
+      "alwaysShow": true,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 772,
+          "path": "pointsUser",
+          "component": "points/user/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "用户管理"
+          },
+          "name": "PointsUser",
+          "menuId": 774,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 772,
+          "path": "pointsMall",
+          "component": "points/mall/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商城管理"
+          },
+          "name": "PointsMall",
+          "menuId": 774,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 772,
+          "path": "pointsOrder",
+          "component": "points/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品订单管理"
+          },
+          "name": "PointsOrder",
+          "menuId": 774,
+          "perms": null
+        }
+      ]
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 11,
+      "type": 0,
+      "parentId": 0,
+      "path": "/applets",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 647,
+          "path": "appletsGoods",
+          "component": "applets/goods/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "世界甲礼商城管理"
+          },
+          "name": "AppletsGoods",
+          "menuId": 648,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 647,
+          "path": "recharge",
+          "component": "applets/recharge/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "充值卡管理"
+          },
+          "name": "RechargeList",
+          "menuId": 650,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 647,
+          "path": "rechargeCard",
+          "component": "applets/recharge/card",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "充值卡列表"
+          },
+          "name": "RechargeCard",
+          "menuId": 651,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 647,
+          "path": "hotSearch",
+          "component": "applets/hotSearch/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "热门搜索"
+          },
+          "name": "HotSearch",
+          "menuId": 652,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 647,
+          "path": "label",
+          "component": "applets/label/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "筛选标签"
+          },
+          "name": "LabelList",
+          "menuId": 653,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 647,
+          "path": "category",
+          "component": "applets/category/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "商品分类"
+          },
+          "name": "AppletsCategory",
+          "menuId": 654,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 647,
+          "path": "active",
+          "component": "applets/active/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "活动管理"
+          },
+          "name": "AppletsActive",
+          "menuId": 655,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 647,
+          "path": "activeGoods",
+          "component": "applets/active/activeGoods",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "商品列表"
+          },
+          "name": "AppletsActiveGoods",
+          "menuId": 656,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 10,
+          "type": 1,
+          "parentId": 647,
+          "path": "activeCountry",
+          "component": "applets/active/activeCountry",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "国家列表"
+          },
+          "name": "AppletsActiveCountry",
+          "menuId": 657,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 11,
+          "type": 1,
+          "parentId": 647,
+          "path": "mallGoods",
+          "component": "applets/goods/mallGoods",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "新增商品"
+          },
+          "name": "AppletsMallGoods",
+          "menuId": 658,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 12,
+          "type": 1,
+          "parentId": 647,
+          "path": "goodsDetail",
+          "component": "applets/goods/detail",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "修改商品"
+          },
+          "name": "AppletsGoodsDetail",
+          "menuId": 659,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 13,
+          "type": 1,
+          "parentId": 647,
+          "path": "scene",
+          "component": "applets/scene/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "场景管理"
+          },
+          "name": "AppletsSceneList",
+          "menuId": 785,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 17,
+          "type": 1,
+          "parentId": 647,
+          "path": "appletsCodeTemp",
+          "component": "applets/codeTemp/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼物支票管理"
+          },
+          "name": "AppletsCodeTemp",
+          "menuId": 789,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 14,
+          "type": 1,
+          "parentId": 647,
+          "path": "appletsGiftGoods",
+          "component": "applets/giftGoods/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "礼券支票商品管理"
+          },
+          "name": "AppletsGiftGoods",
+          "menuId": 786,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 15,
+          "type": 1,
+          "parentId": 647,
+          "path": "appletsMallGiftGoods",
+          "component": "applets/giftGoods/mallGoods",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "新增礼物支票商品"
+          },
+          "name": "AppletsMallGiftGoods",
+          "menuId": 787,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 16,
+          "type": 1,
+          "parentId": 647,
+          "path": "giftOrder",
+          "component": "applets/giftOrder/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "待领取订单"
+          },
+          "name": "GiftOrderList",
+          "menuId": 788,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 18,
+          "type": 1,
+          "parentId": 647,
+          "path": "codeTempList",
+          "component": "applets/codeTemp/code",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "miniCode列表"
+          },
+          "name": "CodeTempList",
+          "menuId": 790,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 505,
+          "path": "appletsOrder",
+          "component": "applets/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "世界甲礼订单管理"
+          },
+          "name": "AppletsOrder",
+          "menuId": 640,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "wechat",
+        "title": "世界甲礼小程序"
+      },
+      "name": "Applets",
+      "menuId": 647,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 11,
+      "type": 0,
+      "parentId": 0,
+      "path": "/coffeemini",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiCategory",
+          "component": "coffeemini/category/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "上海牌商品分类"
+          },
+          "name": "CoffeeminiCategory",
+          "menuId": 870,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiGoods",
+          "component": "coffeemini/goods/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "上海牌商城"
+          },
+          "name": "CoffeeminiGoods",
+          "menuId": 869,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 868,
+          "path": "mallGoods",
+          "component": "coffeemini/goods/mallGoods",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "新增商品页面"
+          },
+          "name": "CoffeeminiMallGoods",
+          "menuId": 873,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 868,
+          "path": "goodsDetail",
+          "component": "coffeemini/goods/detail",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "修改商品页面"
+          },
+          "name": "CoffeeminiGoodsDetail",
+          "menuId": 874,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiActive",
+          "component": "coffeemini/active/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "活动管理"
+          },
+          "name": "CoffeeminiActive",
+          "menuId": 871,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 868,
+          "path": "activeGoods",
+          "component": "coffeemini/active/activeGoods",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "活动商品列表"
+          },
+          "name": "CoffeeminiActiveGoods",
+          "menuId": 872,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 868,
+          "path": "order",
+          "component": "coffeemini/order/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "订单列表"
+          },
+          "name": "CoffeeOrder",
+          "menuId": 875,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 868,
+          "path": "securityCode",
+          "component": "coffeemini/securityCode/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "防伪码管理"
+          },
+          "name": "SecurityCodeList",
+          "menuId": 921,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 868,
+          "path": "card",
+          "component": "coffeemini/card/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "卡券管理"
+          },
+          "name": "CoffeeMiniCardTemp",
+          "menuId": 956,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 868,
+          "path": "codeList",
+          "component": "coffeemini/card/code",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "查看卡券"
+          },
+          "name": "CoffeeminiCardTempCode",
+          "menuId": 966,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 9,
+          "type": 1,
+          "parentId": 868,
+          "path": "unRelevance",
+          "component": "coffeemini/unRelevance/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "未关联卡券管理"
+          },
+          "name": "CoffeeminiUnRelevance",
+          "menuId": 965,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 12,
+          "type": 1,
+          "parentId": 868,
+          "path": "limitLog",
+          "component": "coffeemini/card/limitLog",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "卡券延期记录"
+          },
+          "name": "CoffeeCardLimitLog",
+          "menuId": 979,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 13,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiAuth",
+          "component": "coffeemini/auth/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "上海牌授权管理"
+          },
+          "name": "CoffeeminiAuth",
+          "menuId": 999,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 14,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiStore",
+          "component": "coffeemini/store/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "门店管理"
+          },
+          "name": "CoffeeminiStore",
+          "menuId": 1026,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 15,
+          "type": 1,
+          "parentId": 868,
+          "path": "coffeeminiUser",
+          "component": "coffeemini/user/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "用户管理"
+          },
+          "name": "CoffeeminiUser",
+          "menuId": 1027,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "wechat",
+        "title": "上海牌小程序"
+      },
+      "name": "Coffeemini",
+      "menuId": 868,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 12,
+      "type": 0,
+      "parentId": 0,
+      "path": "/sms",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 523,
+          "path": "sign",
+          "component": "sms/sign/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "短信签名"
+          },
+          "name": "Sign",
+          "menuId": 524,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 523,
+          "path": "company",
+          "component": "sms/company/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "企业管理"
+          },
+          "name": "Company",
+          "menuId": 529,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 523,
+          "path": "user",
+          "component": "sms/company/user",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "成员管理"
+          },
+          "name": "SmsUser",
+          "menuId": 536,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 523,
+          "path": "task",
+          "component": "sms/company/task",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "短信任务"
+          },
+          "name": "SmsTask",
+          "menuId": 547,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 5,
+          "type": 1,
+          "parentId": 523,
+          "path": "template",
+          "component": "sms/template/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "短信模板"
+          },
+          "name": "Template",
+          "menuId": 542,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 6,
+          "type": 1,
+          "parentId": 523,
+          "path": "log",
+          "component": "sms/log/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "发送记录"
+          },
+          "name": "SmsLog",
+          "menuId": 552,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 7,
+          "type": 1,
+          "parentId": 523,
+          "path": "send",
+          "component": "sms/send/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "短信发送"
+          },
+          "name": "SmsSend",
+          "menuId": 553,
+          "perms": ""
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 8,
+          "type": 1,
+          "parentId": 523,
+          "path": "people",
+          "component": "sms/send/people",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "查看"
+          },
+          "name": "People",
+          "menuId": 560,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "message",
+        "title": "短信管理"
+      },
+      "name": "Sms",
+      "menuId": 523,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": false,
+      "orderNum": 12,
+      "type": 0,
+      "parentId": 0,
+      "path": "/email",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 5213,
+          "path": "emailTemplate",
+          "component": "email/template/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "短信模版"
+          },
+          "name": "EmailTemplate",
+          "menuId": 5214,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 5213,
+          "path": "emailSend",
+          "component": "email/send/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "短信发送"
+          },
+          "name": "EmailSend",
+          "menuId": 5219,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "email",
+        "title": "邮件管理"
+      },
+      "name": "Email",
+      "menuId": 5213,
+      "perms": "",
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 12,
+      "type": 0,
+      "parentId": 0,
+      "path": "/plan",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 759,
+          "path": "plan",
+          "component": "plan/plan/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "方案管理"
+          },
+          "name": "PlanList",
+          "menuId": 760,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 759,
+          "path": "planGoods",
+          "component": "plan/plan/planGoods",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "方案商品"
+          },
+          "name": "PlanGoods",
+          "menuId": 761,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "row",
+        "title": "方案管理"
+      },
+      "name": "Plan",
+      "menuId": 759,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 13,
+      "type": 0,
+      "parentId": 0,
+      "path": "/web",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 607,
+          "path": "consultCompany",
+          "component": "web/consultCompany/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "企业咨询"
+          },
+          "name": "consultCompany",
+          "menuId": 608,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 607,
+          "path": "consultSales",
+          "component": "web/consultSales/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "销售咨询"
+          },
+          "name": "consultSales",
+          "menuId": 609,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 3,
+          "type": 1,
+          "parentId": 607,
+          "path": "banner",
+          "component": "web/banner/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "banner管理"
+          },
+          "name": "Banner",
+          "menuId": 610,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 4,
+          "type": 1,
+          "parentId": 607,
+          "path": "sales",
+          "component": "web/sales/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "销售管理"
+          },
+          "name": "Sales",
+          "menuId": 615,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "international",
+        "title": "官网管理"
+      },
+      "name": "web",
+      "menuId": 607,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 14,
+      "type": 0,
+      "parentId": 0,
+      "path": "/blessing",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 620,
+          "path": "temp",
+          "component": "blessing/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "祝福码管理"
+          },
+          "name": "BlessingTemp",
+          "menuId": 621,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 620,
+          "path": "code",
+          "component": "blessing/code",
+          "parentName": null,
+          "meta": {
+            "icon": "",
+            "title": "祝福码列表"
+          },
+          "name": "BlessingCode",
+          "menuId": 622,
+          "perms": ""
+        }
+      ],
+      "meta": {
+        "icon": "color",
+        "title": "祝福码管理"
+      },
+      "name": "Blessing",
+      "menuId": 620,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 15,
+      "type": 0,
+      "parentId": 0,
+      "path": "/channel",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 772,
+          "path": "channel",
+          "component": "channel/channel/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "第三方管理"
+          },
+          "name": "ChannelList",
+          "menuId": 773,
+          "perms": null
+        },
+        {
+          "redirect": null,
+          "hidden": true,
+          "orderNum": 2,
+          "type": 1,
+          "parentId": 772,
+          "path": "user",
+          "component": "channel/channel/user",
+          "parentName": null,
+          "meta": {
+            "icon": null,
+            "title": "用户管理"
+          },
+          "name": "ChannelUser",
+          "menuId": 774,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "logininfor",
+        "title": "第三方管理"
+      },
+      "name": "Channel",
+      "menuId": 772,
+      "perms": null,
+      "alwaysShow": true
+    },
+    {
+      "redirect": null,
+      "hidden": true,
+      "orderNum": 16,
+      "type": 0,
+      "parentId": 0,
+      "path": "/youzan",
+      "component": "Layout",
+      "parentName": null,
+      "children": [
+        {
+          "redirect": null,
+          "hidden": false,
+          "orderNum": 1,
+          "type": 1,
+          "parentId": 902,
+          "path": "data",
+          "component": "youzan/data/index",
+          "parentName": null,
+          "meta": {
+            "icon": "rate",
+            "title": "数据管理"
+          },
+          "name": "YouzanData",
+          "menuId": 903,
+          "perms": null
+        }
+      ],
+      "meta": {
+        "icon": "example",
+        "title": "有赞数据管理"
+      },
+      "name": "YouZan",
+      "menuId": 902,
+      "perms": null,
+      "alwaysShow": true
+    }
+  ],
+  "msg": "",
+  "resCode": "200",
+  "statName": ""
+}
