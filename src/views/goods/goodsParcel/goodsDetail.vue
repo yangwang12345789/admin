@@ -315,6 +315,9 @@ const goodsParcelCalcMoneyTotal = () => {
       })
       form.value.goodsGroupOneSupPrice = spuOneSupPrice.toFixed(2)
       form.value.goodsGroupOneCostPrice = spuOneCostPrice.toFixed(2)
+    } else {
+      form.value.goodsGroupOneSupPrice = 0
+      form.value.goodsGroupOneCostPrice = 0
     }
   })
 }

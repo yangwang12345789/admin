@@ -87,7 +87,7 @@
 
       <el-form-item label="图片" prop="tplImg">
         <UploadPreviewButton
-          tips="建议尺寸750*850"
+          :tips="form.tplType === 1 ? '建议尺寸750*850' : '建议尺寸750*1334'"
           v-model="form.tplImg"
           :limit="1"
           @onSuccess="onValidate('tplImg')"

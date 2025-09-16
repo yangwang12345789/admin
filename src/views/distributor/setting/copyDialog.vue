@@ -37,7 +37,7 @@
             placeholder="请输入客户名称"
             @select="onSelectTargetCustomer"
           />
-          <div class="info">将次客户的商城进行全部覆盖</div>
+          <div class="info">将此客户的商城进行全部覆盖</div>
         </el-form-item>
       </div>
     </el-form>

@@ -3,9 +3,17 @@ import request from '@/utils/request'
 //分销商商品审核-列表查询
 export function queryDistributorGoodsAuditList(data) {
   return request({
-    url: '/admin/distributorMall/mallGoodsAudit/queryDistributorGoodsAuditList',
+    url: '/admin/distributorAuditGoods/queryDistributorGoodsAuditList',
     method: 'post',
     data
+  })
+}
+
+//分销商商品审核列表状态数量
+export function queryDistributorGoodsAuditStatusCount() {
+  return request({
+    url: '/admin/distributorAuditGoods/queryDistributorGoodsAuditStatusCount',
+    method: 'get'
   })
 }
 
@@ -90,10 +98,19 @@ export function gmoAuditRefuse(data) {
   })
 }
 
+// 分销商商品审核操作
+export function batchAuditGoods(data) {
+  return request({
+    url: '/admin/distributorAuditGoods/batchAuditGoods',
+    method: 'post',
+    data
+  })
+}
+
 //分销商商品审核-查看日志
 export function queryAuditLogList(data) {
   return request({
-    url: '/admin/distributorMall/mallGoodsAudit/queryAuditLogList',
+    url: '/admin/distributorAuditGoods/queryAuditLogList',
     method: 'post',
     data
   })

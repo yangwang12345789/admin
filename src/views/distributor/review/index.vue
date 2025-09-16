@@ -99,7 +99,8 @@ import {
   auditStatusOptionsMapping,
   changeTypeOptionsMapping,
   queryDistributorGoodsAuditList,
-  queryAuditLogList
+  queryAuditLogList,
+  queryDistributorGoodsAuditStatusCount
 } from '@/apis/distributor/review'
 import reviewFormDialog from '@views/distributor/review/reviewFormDialog.vue'
 
@@ -118,11 +119,12 @@ let pagination = reactive({
 })
 const tableRef = ref()
 const onRefresh = () => {
+  getTotal()
   getList()
   tableRef.value?.clearSelection()
   selectTableRow.value = []
 }
-let tabsData = reactive({})
+let tabsData = ref({})
 const tabActiveName = ref('allNum')
 const searchFormRules = reactive({})
 const cancleRef = ref({})
@@ -137,7 +139,7 @@ const onTabClick = (tab) => {
   if (typeof cancleRef.value.cancel === 'function') {
     cancleRef.value.cancel()
   }
-  getList()
+  onRefresh()
 }
 let selectTableRow = ref([])
 const hasSelectRow = computed(() => selectTableRow.value.length > 0)
@@ -147,11 +149,11 @@ const onSelectionChange = (val) => {
 }
 const onSizeChange = (val) => {
   pagination.pageSize = val
-  getList()
+  onRefresh()
 }
 const onPageChange = (val) => {
   pagination.pageNum = val
-  getList()
+  onRefresh()
 }
 
 /** 审核按钮操作 */
@@ -159,10 +161,10 @@ const reviewFormDialogVisible = ref(false)
 let reviewFormDialogData = ref({})
 const handleAudit = (auditType, title) => {
   reviewFormDialogData.value = {
-    recordIdList: selectTableRow.value.map((item) => item.recordId),
+    recordIds: selectTableRow.value.map((item) => item.recordId),
     title,
     auditType,
-    subtitle: selectTableRow.value[0].goodsNo
+    subtitle: `已选择：${selectTableRow.value.length}条`
   }
   reviewFormDialogVisible.value = true
 }
@@ -174,12 +176,13 @@ const reset = (isNotNeedFetch) => {
     auditStatus: pagination.auditStatus
   }
   selectTableRow.value = []
-  if (!isNotNeedFetch) getList()
+  if (!isNotNeedFetch) onRefresh()
 }
 
 const onSubmit = () => {
-  getList()
+  onRefresh()
 }
+
 const getList = () => {
   loading.value = true
   const queryParmas = getFormParams()
@@ -189,7 +192,6 @@ const getList = () => {
       if (response.resCode === '200') {
         list.value = response.data.list || []
         total.value = response.data.totalCount || 0
-        tabsData = response.data.auditCountVO || {}
       }
     }
   )
@@ -213,8 +215,28 @@ const getFormParams = () => {
   }
   return searchParams
 }
+const getTotal = () => {
+  let queryParams = getFormParams()
+  queryDistributorGoodsAuditStatusCount(queryParams).then((response) => {
+    if (response.resCode === '200') {
+      let totalList = {
+        allNum: 0
+      }
+      let _data = response.data || []
+      auditStatusOptions
+        .filter((item) => item.value !== '')
+        .forEach((item, index) => {
+          const _filter = _data.find((key) => key.auditStatus === index)
+          totalList[item.name] = _filter ? _filter.statusCount : 0
+        })
+
+      tabsData.value = totalList
+    }
+  })
+}
 
 onActivated(() => {
+  getTotal()
   getList()
 })
 </script>

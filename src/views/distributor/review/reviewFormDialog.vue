@@ -36,17 +36,7 @@
 <script setup>
 import { ref } from 'vue'
 import { ElMessage } from 'element-plus'
-
-import {
-  salesAuditPass,
-  salesAuditRefuse,
-  salesLeaderAuditPass,
-  salesLeaderAuditRefuse,
-  finAuditPass,
-  finAuditRefuse,
-  gmoAuditPass,
-  gmoAuditRefuse
-} from '@/apis/distributor/review'
+import { batchAuditGoods } from '@/apis/distributor/review'
 const props = defineProps(['modelValue', 'data'])
 const emit = defineEmits(['update:modelValue', 'onRefresh'])
 
@@ -64,31 +54,42 @@ const submit = (type) => {
   formRef.value.validate((valid) => {
     if (valid) {
       const formData = {
-        recordId: props.data.recordId,
+        recordIds: props.data.recordIds,
         operateRemark: form.value.operateRemark
       }
-      const successFunc = {
-        openAudit: salesAuditPass,
-        saleLeaderAudit: salesLeaderAuditPass,
-        finAudit: finAuditPass,
-        gmoAudit: gmoAuditPass
+      // 1 销售审核通过
+      // 2.销售主管审核通过
+      // 3. 财务审核通过
+      // 4. 总经办审核通过
+      // 5. 销售审核驳回
+      // 6.销售主管审核驳回
+      // 7.财务审核驳回
+      // 8.总经办审核驳回
+      const successStatus = {
+        openAudit: 1,
+        saleLeaderAudit: 2,
+        finAudit: 3,
+        gmoAudit: 4
       }
 
-      const refuseTypeFunc = {
-        openAudit: salesAuditRefuse,
-        saleLeaderAudit: salesLeaderAuditRefuse,
-        finAudit: finAuditRefuse,
-        gmoAudit: gmoAuditRefuse
+      const refuseTypeStatus = {
+        openAudit: 5,
+        saleLeaderAudit: 6,
+        finAudit: 7,
+        gmoAudit: 8
       }
+      formData.operateType =
+        type === 'refuse'
+          ? refuseTypeStatus[props.data.auditType]
+          : successStatus[props.data.auditType]
 
       if (type === 'refuse' && !form.value.operateRemark) {
         ElMessage.error('请输入审核备注')
         return
       }
       type === 'refuse' ? (refuseLoading.value = true) : (passLoading.value = true)
-      let func =
-        type === 'refuse' ? refuseTypeFunc[props.data.auditType] : successFunc[props.data.auditType]
-      func(formData).then((response) => {
+
+      batchAuditGoods(formData).then((response) => {
         type === 'refuse' ? (refuseLoading.value = false) : (passLoading.value = false)
         if (response.resCode == '200') {
           close()
