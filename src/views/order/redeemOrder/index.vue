@@ -81,6 +81,7 @@
         v-model="exportExcelDialogVisible"
         :fetchApi="getExchangeOrderCanExportFiled"
         :queryParams="queryParams"
+        downloadTitle="兑换订单报表明细"
         exportUrl="/admin/orderExport/exportUserOrderList"
       />
     </template>

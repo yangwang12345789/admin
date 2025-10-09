@@ -31,9 +31,7 @@
           v-hasPermi="['coffeemini:order:export']"
           type="warning"
           icon="download"
-          @click="handleExport"
-          :loading="exportLoading"
-          :disabled="exportLoading"
+          @click="onExport"
           >订单导出</el-button
         >
       </template>
@@ -78,6 +76,15 @@
         :data="redeemOrderDetailDialogData"
       />
     </template>
+    <template v-if="exportExcelDialogVisible">
+      <ExportExcelDialog
+        v-model="exportExcelDialogVisible"
+        :fetchApi="getExchangeOrderCanExportFiled"
+        :queryParams="queryParams"
+        downloadTitle="申工社报表明细"
+        exportUrl="/admin/orderExport/exportUserOrderList"
+      />
+    </template>
   </PageWrapLayout>
 </template>
 
@@ -92,7 +99,9 @@ import { getOrderYearTimeObj } from '@/utils'
 import redeemOrderDetailDialog from '@views/order/redeemOrder/redeemOrderDetailDialog.vue'
 import { orderSourceOptionsMapping } from '@/apis/order/order'
 import { goodsTypeOptionsMapping } from '@/apis/gift/coupon'
-
+import {
+  getExchangeOrderCanExportFiled
+} from '@/apis/order/redeemOrder'
 defineOptions({
   name: 'PointsOrder'
 })
@@ -234,23 +243,14 @@ const getList = () => {
     }
   )
 }
-const exportLoading = ref(false)
-const handleExport = () => {
-  const queryParams = getFormParams()
-  queryParams.convertOrderStatus = pagination.value.convertOrderStatus
-  queryParams.orderSource = 2
-  exportLoading.value = true
 
-  onCommonExport({
-    onSuccess: () => {
-      exportLoading.value = false
-    },
-    queryParams,
-    isXlsx: true,
-    url: '/admin/orderExport/exportUserOrderList',
-    confirmTitle: '是否确认导出所有申工社订单数据?',
-    downloadTitle: '申工社订单列表'
-  })
+const exportExcelDialogVisible = ref(false)
+const queryParams = ref({})
+const onExport = () => {
+  queryParams.value = getFormParams()
+  queryParams.value.convertOrderStatus = pagination.value.convertOrderStatus
+  queryParams.value.orderSource = 2
+  exportExcelDialogVisible.value = true
 }
 onActivated(() => {
   onRefresh()

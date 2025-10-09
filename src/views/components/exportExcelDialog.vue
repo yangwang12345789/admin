@@ -50,6 +50,10 @@ const props = defineProps({
     type: String,
     default: '导出'
   },
+  downloadTitle: {
+    type: String,
+    default: '订单报表明细'
+  },
   fetchApi: {
     type: Function,
     default: () => {}
@@ -67,7 +71,7 @@ const props = defineProps({
     default: {}
   }
 })
-const emit = defineEmits(['update:modelValue', 'title', 'fetchApi', 'exportUrl', 'params'])
+const emit = defineEmits(['update:modelValue' ])
 
 const close = () => {
   emit('update:modelValue', false)
@@ -86,7 +90,7 @@ const handleExport = () => {
       filedNameList: checkList.value
     },
     url: props.exportUrl,
-    downloadTitle: '订单报表明细',
+    downloadTitle: props.downloadTitle,
     isXlsx: true
   })
 }

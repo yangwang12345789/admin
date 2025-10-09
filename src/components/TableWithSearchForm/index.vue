@@ -56,7 +56,7 @@
             <template v-if="!item.column">
               <el-table-column
                 v-if="item.slot"
-                align="center"
+                align="left"
                 v-bind="{ ...item, ...{ prop: item.name } }"
               >
                 <template v-if="item.info" #header>
@@ -77,7 +77,7 @@
               </el-table-column>
               <el-table-column
                 v-else
-                align="center"
+                align="left"
                 v-bind="{ ...item, ...{ prop: item.name } }"
                 :formatter="showEmptyTable"
               >
