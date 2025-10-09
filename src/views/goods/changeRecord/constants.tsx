@@ -11,7 +11,8 @@ export const columns = [
     label: '商品编码',
     width: 140,
     slot: true,
-    lgspan: 8
+    lgspan: 8,
+    align:'left'
   },
   {
     name: 'goodsName',
@@ -20,7 +21,8 @@ export const columns = [
     searchType: 'input',
     width: 400,
     showOverflowTooltip: true,
-    lgspan: 8
+    lgspan: 8,
+    align:'left'
   },
   {
     name: 'goodsNo',

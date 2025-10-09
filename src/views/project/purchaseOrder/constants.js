@@ -18,7 +18,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    minWidth: 225
+    minWidth: 225,
+    align:'left'
   },
   {
     name: 'purchaseOrderName',
@@ -26,7 +27,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     minWidth: 374,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'projectNo',

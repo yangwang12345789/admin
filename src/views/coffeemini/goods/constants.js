@@ -12,14 +12,16 @@ export const columns = [
   {
     name: 'goodsNo',
     label: '商品编码',
-    minWidth: 114
+    minWidth: 114,
+    align:'left'
   },
   {
     name: 'goodsName',
     label: '商品名称',
     minWidth: 374,
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
   {
     name: 'goodsNo',

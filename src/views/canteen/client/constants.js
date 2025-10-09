@@ -6,7 +6,8 @@ export const columns = [
     label: '食堂名称',
     search: true,
     searchType: 'input',
-    minWidth: 300
+    minWidth: 300,
+    align:'left'
   },
   {
     name: 'canteenType',
@@ -28,7 +29,8 @@ export const columns = [
   {
     name: 'canteenAddress',
     label: '食堂地址',
-    minWidth: 310
+    minWidth: 310,
+    align:'left'
   },
   {
     name: 'canteenContacts',

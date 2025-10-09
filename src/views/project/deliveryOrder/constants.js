@@ -16,7 +16,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    width: 210
+    width: 210,
+    align:'left'
   },
   // {
   //   name: 'purchaseOrderNo',
@@ -31,7 +32,8 @@ export const columns = [
     label: '发货商品编码',
     search: true,
     searchType: 'input',
-    width: 150
+    width: 150,
+    align:'left'
   },
   {
     name: 'deliveryGoodsName',
@@ -39,7 +41,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     width: 250,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
 
   {

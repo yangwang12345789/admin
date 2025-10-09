@@ -6,7 +6,8 @@ export const columns = [
     label: '分销商名称',
     name: 'distributorName',
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
   {
     label: '分销商标签',

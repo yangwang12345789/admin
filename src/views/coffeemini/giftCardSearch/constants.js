@@ -9,14 +9,16 @@ export const columns = [
     label: '礼物卡编号',
     minWidth: 200,
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
   {
     name: 'giftCode',
     label: '礼物卡code',
     search: true,
     searchType: 'input',
-    minWidth: 200
+    minWidth: 200,
+    align:'left'
   },
 
   {
@@ -69,7 +71,8 @@ export const columns = [
   {
     name: 'remark',
     label: '备注',
-    minWidth: 220
+    minWidth: 220,
+    align:'left'
   },
 
   {

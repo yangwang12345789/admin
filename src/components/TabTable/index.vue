@@ -68,7 +68,8 @@
             <template v-for="item in baseTableFormColumns" :key="item.name">
               <template v-if="!item.column">
                 <template v-if="item.slot">
-                  <el-table-column align="left" v-bind="{ ...item, ...{ prop: item.name } }" >
+                  <el-table-column 
+                    align="center"  v-bind="{ ...item, ...{ prop: item.name } }" >
                     <template #header v-if="item.info">
                       <el-tooltip class="item" effect="dark" :content="item.info" placement="top">
                         <span class="flex">
@@ -90,9 +91,9 @@
                 </template>
                 <template v-else>
                   <el-table-column
+                    align="center"
                     :prop="item.name"
                     v-bind="item"
-                    align="left"
                     :formatter="showEmptyTable"
                   >
                     <template v-if="item.info" #header>

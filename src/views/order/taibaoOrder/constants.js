@@ -12,21 +12,24 @@ export const columns = [
     label: '兑换单号',
     search: true,
     searchType: 'input',
-    minWidth: 196
+    minWidth: 196,
+    align:'left'
   },
   {
     name: 'dakaId',
     label: '太保科技单号',
     search: true,
     searchType: 'input',
-    minWidth: 103
+    minWidth: 103,
+    align:'left'
   },
   {
     name: 'goodsNo',
     label: '商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 131
+    minWidth: 131,
+    align:'left'
   },
   {
     name: 'goodsName',
@@ -34,7 +37,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     minWidth: 291,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'convertOrderStatus',

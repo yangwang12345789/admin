@@ -21,7 +21,8 @@ export const columns = [
     label: '分销商名称',
     search: true,
     searchType: 'input',
-    minWidth: 100
+    minWidth: 100,
+    align:'left'
   },
 
   {
@@ -29,7 +30,8 @@ export const columns = [
     label: '分销商客户',
     search: true,
     searchType: 'input',
-    minWidth: 100
+    minWidth: 100,
+    align:'left'
   },
 
   {
@@ -37,7 +39,8 @@ export const columns = [
     label: '商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 100
+    minWidth: 100,
+    align:'left'
   },
   {
     name: 'goodsName',
@@ -45,7 +48,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     showOverflowTooltip: true,
-    minWidth: 350
+    minWidth: 350,
+    align:'left'
   },
 
   {

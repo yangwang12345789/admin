@@ -14,7 +14,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     minWidth: 368,
-    slot: true
+    slot: true,
+    align:'left'
   },
   {
     name: 'boxType',
@@ -52,7 +53,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     slot: true,
-    minWidth: 266
+    minWidth: 266,
+    align:'left'
   },
 
   {

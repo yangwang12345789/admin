@@ -7,7 +7,7 @@ export const columns = [
     fixed: 'left',
     align: 'center',
     reserveSelection: true,
-    minWidth: 46
+    minWidth: 42
   },
   {
     name: 'goodsName',
@@ -21,12 +21,14 @@ export const columns = [
     label: '商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 110
+    minWidth: 110,
+    align:'left'
   },
   {
     name: 'goodsName',
     label: '商品名称',
-    minWidth: 247
+    minWidth: 245,
+    align:'left'
   },
   {
     name: 'cidOne',

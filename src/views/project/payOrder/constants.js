@@ -14,7 +14,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    minWidth: 183
+    minWidth: 183,
+    align:'left'
   },
   {
     name: 'auditPayStatus',
@@ -47,7 +48,8 @@ export const columns = [
     name: 'deliveryGoodsName',
     label: '发货商品名称',
     minWidth: 256,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
 
   {

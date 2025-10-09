@@ -12,7 +12,8 @@ export const columns = [
     label: '渠道客户名称',
     search: true,
     searchType: 'input',
-    minWidth: 350
+    minWidth: 350,
+    align:'left'
   },
   {
     label: '客户标签',
@@ -27,7 +28,8 @@ export const columns = [
     label: '分销商名称',
     search: true,
     searchType: 'input',
-    minWidth: 200
+    minWidth: 200,
+    align:'left'
   },
   {
     name: 'channelUrl',

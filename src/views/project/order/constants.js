@@ -17,7 +17,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'projectName',
@@ -26,7 +27,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'projectNo',
@@ -35,7 +37,8 @@ export const columns = [
     sortable: 'custom',
     search: true,
     searchType: 'input',
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'businessType',

@@ -37,7 +37,8 @@ export const columns = [
   {
     name: 'remark',
     label: '备注',
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'createTime',

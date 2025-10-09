@@ -11,7 +11,8 @@ export const columns = [
     name: 'canteenName',
     label: '食堂名称',
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
   {
     name: 'loginAccount',

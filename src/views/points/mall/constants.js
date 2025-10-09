@@ -21,12 +21,14 @@ export const columns = [
     label: '商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 111
+    minWidth: 111,
+    align:'left'
   },
   {
     name: 'goodsName',
     label: '商品名称',
-    minWidth: 250
+    minWidth: 250,
+    align:'left'
   },
   {
     name: 'cidOne',

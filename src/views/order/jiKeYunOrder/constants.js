@@ -19,18 +19,21 @@ export const columns = [
     label: '发货单号',
     search: true,
     searchType: 'input',
-    minWidth: 224
+    minWidth: 224,
+    align:'left'
   },
   {
     name: 'goodsNo',
     label: '发货商品编码',
-    minWidth: 131
+    minWidth: 131,
+    align:'left'
   },
   {
     name: 'goodsName',
     label: '发货商品名称',
     minWidth: 346,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'odNum',

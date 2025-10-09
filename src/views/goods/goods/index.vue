@@ -746,7 +746,6 @@ console.log('>>> baseColumns', baseColumns)
 .name.link {
   display: flex;
   align-content: center;
-  justify-content: center;
   .tag {
     margin-top: 2px;
   }

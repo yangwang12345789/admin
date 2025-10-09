@@ -6,7 +6,8 @@ export const columns = [
     label: '商城名称',
     search: true,
     searchType: 'input',
-    minWidth: 723
+    minWidth: 723,
+    align:'left'
   },
   {
     name: 'mallType',

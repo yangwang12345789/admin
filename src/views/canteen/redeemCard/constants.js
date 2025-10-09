@@ -18,12 +18,14 @@ export const columns = [
     name: 'boxId',
     label: '券号',
     search: true,
-    searchType: 'input-range'
+    searchType: 'input-range',
+    align:'left'
   },
   {
     name: 'boxShowName',
     label: '礼券名称',
-    width: 150
+    width: 150,
+    align:'left'
   },
   {
     name: 'boxTitle',
@@ -32,7 +34,8 @@ export const columns = [
   {
     name: 'canteenName',
     label: '食堂名称',
-    width: 150
+    width: 150,
+    align:'left'
   },
   {
     name: 'canteenType',

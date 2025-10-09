@@ -15,7 +15,8 @@ export const columns = [
     label: '卡券名称',
     search: true,
     searchType: 'input',
-    minWidth: 246
+    minWidth: 246,
+    align:'left'
   },
   {
     name: 'cardType',
@@ -38,7 +39,8 @@ export const columns = [
   {
     name: 'exchangeGoodsName',
     label: '核销商品',
-    minWidth: 302
+    minWidth: 302,
+    align:'left'
   },
   {
     name: 'exchangeGoodsPrice',

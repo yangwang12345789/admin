@@ -5,7 +5,8 @@ export const columns = [
     name: 'goodsNo',
     label: '商品编码',
     minWidth: 180,
-    slot: true
+    slot: true,
+    align:'left'
   },
   {
     name: 'goodsName',
@@ -13,7 +14,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     slot: true,
-    minWidth: 600
+    minWidth: 600,
+    align:'left'
   },
   {
     name: 'goodsSellPrice',

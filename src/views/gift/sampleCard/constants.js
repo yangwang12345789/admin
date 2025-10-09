@@ -9,7 +9,8 @@ export const columns = [
     label: '礼券名称',
     search: true,
     searchType: 'input',
-    minWidth: 480
+    minWidth: 480,
+    align:'left'
   },
   {
     name: 'boxId',
@@ -27,7 +28,8 @@ export const columns = [
   {
     name: 'mallName',
     label: '关联商城',
-    minWidth: 246
+    minWidth: 246,
+    align:'left'
   },
   {
     name: 'boxUrl',

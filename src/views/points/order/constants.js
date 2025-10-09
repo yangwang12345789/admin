@@ -9,14 +9,16 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    minWidth: 190
+    minWidth: 190,
+    align:'left'
   },
   {
     name: 'exchangeGoodsNo',
     label: '兑换商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 150
+    minWidth: 150,
+    align:'left'
   },
   {
     name: 'exchangeGoodsName',
@@ -24,7 +26,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     minWidth: 350,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'orderNum',

@@ -71,7 +71,8 @@ export const columns = [
     name: 'cardRemark',
     label: '备注',
     width: 260,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'limitTime',

@@ -4,14 +4,16 @@ export const columns = [
     label: '授权编码',
     search: true,
     searchType: 'input',
-    minWidth: 120
+    minWidth: 120,
+    align:'left'
   },
   {
     name: 'client',
     label: '客户名称',
     search: true,
     searchType: 'input',
-    minWidth: 238
+    minWidth: 238,
+    align:'left'
   },
   {
     name: 'contactName',
@@ -28,7 +30,8 @@ export const columns = [
     label: '授权产品',
     search: true,
     searchType: 'input',
-    minWidth: 180
+    minWidth: 180,
+    align:'left'
   },
   {
     name: 'authNature',

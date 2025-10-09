@@ -60,7 +60,8 @@ export const columns = [
   {
     name: 'remark',
     label: '备注',
-    minWidth: 220
+    minWidth: 220,
+    align:'left'
   },
   {
     name: 'remark',

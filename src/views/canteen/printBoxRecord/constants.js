@@ -45,7 +45,8 @@ export const columns = [
   },
   {
     name: 'canteenName',
-    label: '食堂名称'
+    label: '食堂名称',
+    align:'left'
   },
   {
     name: 'canteenType',

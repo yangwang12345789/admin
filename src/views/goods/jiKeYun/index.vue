@@ -32,11 +32,11 @@
       </template>
 
       <template #system>
-        <el-table-column prop="goodsNo" label="商品编码" align="center" />
+        <el-table-column prop="goodsNo" label="商品编码" align="left" />
         <el-table-column
           prop="goodsName"
           label="商品名称"
-          align="center"
+          align="left"
           width="200"
           :showOverflowTooltip="true"
         />
@@ -82,13 +82,13 @@
         <el-table-column
           prop="goodsCode"
           label="货品编码"
-          align="center"
+          align="left"
           :formatter="showEmptyTable"
         />
         <el-table-column
           prop="itemName"
           label="货品名称"
-          align="center"
+          align="left"
           :formatter="showEmptyTable"
           :showOverflowTooltip="true"
         />

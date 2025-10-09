@@ -13,14 +13,16 @@ export const columns = [
     search: true,
     searchType: 'input',
     width: 220,
-    hasPermi: 'project:detail:supName'
+    hasPermi: 'project:detail:supName',
+    align:'left'
   },
   {
     name: 'username',
     label: '账号',
     width: 180,
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
   {
     name: 'accountType',
@@ -223,7 +225,8 @@ export const columns = [
     name: 'remark',
     label: '备注',
     width: 200,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'operation',

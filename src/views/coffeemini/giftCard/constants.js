@@ -4,7 +4,8 @@ export const columns = [
     name: 'cardTempName',
     label: '礼物卡名称',
     search: true,
-    searchType: 'input'
+    searchType: 'input',
+    align:'left'
   },
 
   {
@@ -42,7 +43,8 @@ export const columns = [
   {
     name: 'remark',
     label: '礼物卡备注',
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'createTime',

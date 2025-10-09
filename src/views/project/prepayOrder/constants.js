@@ -17,14 +17,16 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    minWidth: 205
+    minWidth: 205,
+    align:'left'
   },
   {
     name: 'prepayOrderName',
     label: '预付款单名称',
     search: true,
     searchType: 'input',
-    minWidth: 383
+    minWidth: 383,
+    align:'left'
   },
   {
     name: 'purchaseOrderNo',

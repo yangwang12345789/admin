@@ -6,7 +6,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     width: 400,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'cardType',
@@ -33,7 +34,8 @@ export const columns = [
     name: 'cardRemark',
     label: '备注',
     width: 400,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
   {
     name: 'createTime',

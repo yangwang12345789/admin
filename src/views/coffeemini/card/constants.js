@@ -5,7 +5,8 @@ export const columns = [
     label: '卡券名称',
     search: true,
     searchType: 'input',
-    minWidth: 324
+    minWidth: 324,
+    align:'left'
   },
   {
     name: 'projectNo',
@@ -57,17 +58,20 @@ export const columns = [
   {
     name: 'goodsNo',
     label: '商品编码',
-    minWidth: 110
+    minWidth: 110,
+    align:'left'
   },
   {
     name: 'goodsName',
     label: '商品名称',
-    minWidth: 375
+    minWidth: 375,
+    align:'left'
   },
   {
     name: 'remark',
     label: '备注',
-    minWidth: 99
+    minWidth: 99,
+    align:'left'
   },
   {
     name: 'projectNo',

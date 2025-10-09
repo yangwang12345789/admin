@@ -16,14 +16,16 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    minWidth: 210
+    minWidth: 210,
+    align:'left'
   },
   {
     name: 'deliveryGoodsNo',
     label: '发货商品编码',
     search: true,
     searchType: 'input',
-    minWidth: 124
+    minWidth: 124,
+    align:'left'
   },
   {
     name: 'orderSource',
@@ -70,7 +72,8 @@ export const columns = [
     search: true,
     searchType: 'input',
     minWidth: 302,
-    showOverflowTooltip: true
+    showOverflowTooltip: true,
+    align:'left'
   },
 
   {
@@ -177,7 +180,8 @@ export const columns = [
     name: 'supName',
     label: '供应商',
     minWidth: 214,
-    hasPermi: 'project:detail:supName'
+    hasPermi: 'project:detail:supName',
+    align:'left'
   },
   {
     name: 'orderTime',

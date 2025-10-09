@@ -12,7 +12,8 @@ export const columns = [
     name: 'goodsNo',
     label: '商品编码',
     width: 120,
-    slot: true
+    slot: true,
+    align:'left'
   },
   {
     name: 'goodsName',
@@ -20,7 +21,8 @@ export const columns = [
     slot: true,
     search: true,
     searchType: 'input',
-    width: 310
+    width: 310,
+    align:'left'
   },
   {
     name: 'goodsSellPrice',
@@ -213,7 +215,8 @@ export const columns = [
     label: '供应商',
     width: 250,
     showOverflowTooltip: true,
-    hasPermi: 'project:detail:supName'
+    hasPermi: 'project:detail:supName',
+    align:'left'
   },
   {
     name: 'cgName',

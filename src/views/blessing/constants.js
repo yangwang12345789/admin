@@ -21,7 +21,8 @@ export const columns = [
   },
   {
     name: 'remark',
-    label: '备注'
+    label: '备注',
+    align:'left'
   },
   {
     name: 'createTime',
