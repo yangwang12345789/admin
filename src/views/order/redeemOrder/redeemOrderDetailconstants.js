@@ -27,7 +27,7 @@ export const columns = [
   },
   {
     name: 'orderStatus',
-    label: '订单状态',
+    label: '发货订单状态',
     slot: true,
     minWidth: 150
   }

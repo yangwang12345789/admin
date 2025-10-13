@@ -1,6 +1,6 @@
 <template>
   <PageWrapLayout class="order_wrap">
-    <TabTable
+    <TableWithSearchForm
       :loading="loading"
       :columns="baseColumns"
       :searchFormRules="searchFormRules"
@@ -40,10 +40,11 @@
           {{ scope.row.orderNo }}
         </div>
       </template>
-      <template #convertOrderStatus="scope">
+
+      <template #orderStatus="scope">
         <EnumTag
-          :mapping="convertOrderStatusOptionsMapping"
-          name="convertOrderStatus"
+          :mapping="newConvertOrderStatusOptionsMapping"
+          name="orderStatus"
           :scope="scope"
         />
       </template>
@@ -67,7 +68,7 @@
           >
         </div>
       </template>
-    </TabTable>
+    </TableWithSearchForm>
 
     <template v-if="redeemOrderDetailDialogVisible">
       <redeemOrderDetailDialog
@@ -91,7 +92,7 @@
 <script setup>
 import { ref, reactive, onMounted, onActivated } from 'vue'
 import { convertOrderStatusOptions, convertOrderStatusOptionsMapping } from '@/apis/order/order'
-import { queryRedeemOrderList, queryWaitOrderCount } from '@/apis/order/redeemOrder'
+import { queryRedeemOrderList, queryWaitOrderCount,newConvertOrderStatusOptionsMapping } from '@/apis/order/redeemOrder'
 import { onCommonExport } from '@/utils'
 import { ElMessage } from 'element-plus'
 import { columns } from './constants'
@@ -187,19 +188,21 @@ const tableRef = ref()
 
 const onRefresh = () => {
   getList()
-  getTotal()
+  // getTotal()
 }
 
 const reset = () => {
   pagination.value.pageNum = 1
   pagination.value.pageSize = 10
-  pagination.value.convertOrderStatus = pagination.value.convertOrderStatus
   pagination.value.currentCursor = undefined
   pagination.value.pageDirectionStatus = undefined
 
   const _index = baseColumns.findIndex((item) => item.name === 'orderTime')
 
   baseColumns[_index].value = getOrderYearTimeObj().range
+  const _index2 = baseColumns.findIndex((item) =>  item.searchType === 'radio' && item.name === 'orderStatus')
+
+  baseColumns[_index2].value = 1
 
   onRefresh()
 }
@@ -248,7 +251,6 @@ const exportExcelDialogVisible = ref(false)
 const queryParams = ref({})
 const onExport = () => {
   queryParams.value = getFormParams()
-  queryParams.value.convertOrderStatus = pagination.value.convertOrderStatus
   queryParams.value.orderSource = 2
   exportExcelDialogVisible.value = true
 }

@@ -1,6 +1,7 @@
 import { getOrderYearTimeObj } from '@/utils'
 import { orderSourceOptions } from '@/apis/order/order'
 import { goodsTypeOptions } from '@/apis/gift/coupon'
+import { newConvertOrderStatusOptions } from '@/apis/order/redeemOrder'
 
 export const columns = [
   {
@@ -40,8 +41,8 @@ export const columns = [
     minWidth: 85
   },
   {
-    name: 'convertOrderStatus',
-    label: '订单状态',
+    name: 'orderStatus',
+    label: '兑换订单状态',
     slot: true,
     minWidth: 170
   },
@@ -63,6 +64,17 @@ export const columns = [
     searchType: 'date-time-range-2',
     lgspan: 12,
     hidden: true
+  },
+  {
+    name: 'orderStatus',
+    label: '兑换订单状态',
+    hidden:true,
+    search: true,
+    searchType: 'radio',
+    options: newConvertOrderStatusOptions,
+    value:1,
+    lgspan: 12,
+    span: 24
   },
   {
     name: 'name',

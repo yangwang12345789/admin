@@ -1,6 +1,6 @@
 <template>
   <PageWrapLayout class="order_wrap">
-    <TabTable
+    <TableWithSearchForm
       :loading="loading"
       :columns="baseColumns"
       :searchFormRules="searchFormRules"
@@ -31,9 +31,7 @@
           v-hasPermi="['gift:order:export']"
           type="warning"
           icon="download"
-          @click="handleExport"
-          :loading="exportLoading"
-          :disabled="exportLoading"
+          @click="onExport"
           >订单导出</el-button
         >
       </template>
@@ -42,10 +40,10 @@
           {{ scope.row.orderNo }}
         </div>
       </template>
-      <template #convertOrderStatus="scope">
+      <template #orderStatus="scope">
         <EnumTag
-          :mapping="convertOrderStatusOptionsMapping"
-          name="convertOrderStatus"
+          :mapping="newConvertOrderStatusOptionsMapping"
+          name="orderStatus"
           :scope="scope"
         />
       </template>
@@ -69,13 +67,22 @@
           >
         </div>
       </template>
-    </TabTable>
+    </TableWithSearchForm>
 
     <template v-if="redeemOrderDetailDialogVisible">
       <redeemOrderDetailDialog
         v-model="redeemOrderDetailDialogVisible"
         :orderId="redeemOrderDetailDialogData.orderId"
         :data="redeemOrderDetailDialogData"
+      />
+    </template>
+    <template v-if="exportExcelDialogVisible">
+      <ExportExcelDialog
+        v-model="exportExcelDialogVisible"
+        :fetchApi="getExchangeOrderCanExportFiled"
+        :queryParams="queryParams"
+        downloadTitle="礼券订单报表明细"
+        exportUrl="/admin/boxOrder/exportMallOrderList"
       />
     </template>
   </PageWrapLayout>
@@ -85,6 +92,7 @@
 import { ref, reactive, onMounted, onActivated } from 'vue'
 import { convertOrderStatusOptions, convertOrderStatusOptionsMapping } from '@/apis/order/order'
 import { queryOrderList, queryWaitOrderCount } from '@/apis/gift/order'
+import {getExchangeOrderCanExportFiled,newConvertOrderStatusOptionsMapping} from '@/apis/order/redeemOrder'
 import { onCommonExport } from '@/utils'
 import { ElMessage } from 'element-plus'
 import { columns } from './constants'
@@ -176,20 +184,21 @@ const tableRef = ref()
 
 const onRefresh = () => {
   getList()
-  getTotal()
+  // getTotal()
 }
 
 const reset = () => {
   pagination.value.pageNum = 1
   pagination.value.pageSize = 10
-  pagination.value.convertOrderStatus = pagination.value.convertOrderStatus
   pagination.value.currentCursor = undefined
   pagination.value.pageDirectionStatus = undefined
 
   const _index = baseColumns.findIndex((item) => item.name === 'orderTime')
 
   baseColumns[_index].value = getOrderYearTimeObj().range
+  const _index2 = baseColumns.findIndex((item) =>  item.searchType === 'radio' && item.name === 'orderStatus')
 
+  baseColumns[_index2].value = 1
   onRefresh()
 }
 
@@ -231,23 +240,14 @@ const getList = () => {
   })
 }
 
-const exportLoading = ref(false)
-const handleExport = () => {
-  const queryParams = getFormParams()
-  queryParams.convertOrderStatus = pagination.value.convertOrderStatus
-  exportLoading.value = true
-  onCommonExport({
-    onSuccess: () => {
-      exportLoading.value = false
-    },
-    isXlsx: true,
-    queryParams,
-    url: `/admin/boxOrder/exportMallOrderList`,
-    confirmTitle: '是否确认导出礼券订单报表数据?',
-    downloadTitle: '礼券订单报表明细'
-  })
-}
 
+const exportExcelDialogVisible = ref(false)
+const queryParams = ref({})
+const onExport = () => {
+  queryParams.value = getFormParams()
+  queryParams.value.orderSource = 2
+  exportExcelDialogVisible.value = true
+}
 onActivated(() => {
   onRefresh()
 })

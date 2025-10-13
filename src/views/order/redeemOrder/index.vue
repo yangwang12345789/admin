@@ -16,6 +16,7 @@
       ref="tableRef"
       rowKey="odId"
       layout="total, sizes, prev, next"
+      searchPaddingLeft="24px"
       @page-change="onPageChange"
       @tabClick="onTabClick"
       @size-change="sizeChange"
@@ -39,10 +40,10 @@
           {{ scope.row.orderNo }}
         </div>
       </template>
-      <template #convertOrderStatus="scope">
+      <template #orderStatus="scope">
         <EnumTag
-          :mapping="convertOrderStatusOptionsMapping"
-          name="convertOrderStatus"
+          :mapping="newConvertOrderStatusOptionsMapping"
+          name="orderStatus"
           :scope="scope"
         />
       </template>
@@ -94,7 +95,8 @@ import { convertOrderStatusOptions, convertOrderStatusOptionsMapping } from '@/a
 import {
   queryRedeemOrderList,
   queryWaitOrderCount,
-  getExchangeOrderCanExportFiled
+  getExchangeOrderCanExportFiled,
+  newConvertOrderStatusOptionsMapping
 } from '@/apis/order/redeemOrder'
 import { onCommonExport } from '@/utils'
 import { ElMessage } from 'element-plus'
@@ -193,13 +195,17 @@ const onRefresh = () => {
 const reset = () => {
   pagination.value.pageNum = 1
   pagination.value.pageSize = 10
-  pagination.value.convertOrderStatus = pagination.value.convertOrderStatus
   pagination.value.currentCursor = undefined
   pagination.value.pageDirectionStatus = undefined
 
   const _index = baseColumns.findIndex((item) => item.name === 'orderTime')
 
   baseColumns[_index].value = getOrderYearTimeObj().range
+
+  
+  const _index2 = baseColumns.findIndex((item) =>  item.searchType === 'radio' && item.name === 'orderStatus')
+
+  baseColumns[_index2].value = 1
 
   onRefresh()
 }
@@ -246,7 +252,6 @@ const exportExcelDialogVisible = ref(false)
 const queryParams = ref({})
 const onExport = () => {
   queryParams.value = getFormParams()
-  queryParams.value.convertOrderStatus = pagination.value.convertOrderStatus
   exportExcelDialogVisible.value = true
 }
 
