@@ -11,6 +11,14 @@
     <el-table-column label="序号" type="index" align="center" prop="index" fixed="left">
       <template #default="scope">{{ scope.row.schemeIndex }} </template>
     </el-table-column>
+    <el-table-column label="项目ID" align="center" width="80" prop="projectSchemeId"  >
+      <template #default="scope">
+        <template v-if="scope.row && String(scope.row.projectSchemeId).indexOf('id')===-1">
+          {{scope.row.projectSchemeId}}
+        </template>
+        <template v-else>-</template>
+      </template>
+    </el-table-column>
     <el-table-column
       v-if="[0, 1].includes(businessType)"
       key="boxNo1"
@@ -27,7 +35,6 @@
       label="方案名称"
       align="center"
       width="160"
-      :row-span="getRowSpan"
       prop="schemeName"
     >
       <template #default="scope">

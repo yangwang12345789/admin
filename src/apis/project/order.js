@@ -891,6 +891,7 @@ export const schemeKey = [
 
 export const schemeColumnKey = [
   'schemeName',
+  'projectSchemeId',
   'boxNo',
   'schemeSalesPrice',
   'schemeCostPrice',
@@ -899,6 +900,10 @@ export const schemeColumnKey = [
   'schemeNum',
   'schemeRemark'
 ]
+
+
+
+
 
 export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
   return flattenedData.reduce((result, item) => {
@@ -909,8 +914,6 @@ export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
     if (!scheme) {
       scheme = {
         ...pick(item, schemeKey),
-        projectSchemeId:
-          item.projectSchemeId.toString().indexOf('id') > -1 ? undefined : item.projectSchemeId,
         goodsDTOList: []
       }
       result.push(scheme)
@@ -923,4 +926,13 @@ export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
 
     return result
   }, [])
+}
+
+
+export const unflattenDataNew = (flattenedData) => {
+ return flattenedData.map(item=>{
+    return {...item,projectSchemeId:item.projectSchemeId.toString().indexOf('id')>-1?undefined:item.projectSchemeId,goodsDTOList:item.goodsDTOList.map(key=>{
+      return {...key,projectSchemeId:key.projectSchemeId.toString().indexOf('id')>-1?undefined:key.projectSchemeId}
+    })}
+  })
 }

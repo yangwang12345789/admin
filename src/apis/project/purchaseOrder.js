@@ -68,14 +68,7 @@ export function addressFileUpload(data) {
     data: data
   })
 }
-// 线下采购订单-修改地址
-export function updateAddressInfo(data) {
-  return request({
-    url: '/admin/offlineBusiness/purchaseOrder/updateAddressInfo',
-    method: 'post',
-    data: data
-  })
-}
+
 
 // 线下采购订单-生成发货订单
 export function generateDeliveryOrder(purchaseOrderId) {

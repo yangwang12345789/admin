@@ -313,9 +313,7 @@
                     size="small"
                     icon="plus"
                     @click="addProjectGoodsSingle()"
-                    >{{
-                      ['add', 'edit', 'refund'].includes(type) ? '添加方案' : '添加商品'
-                    }}</el-button
+                    >添加方案</el-button
                   >
                   <el-button
                     v-if="['opeAudit'].includes(type)"
@@ -674,6 +672,7 @@ import { onCommonExport, calcGoodsPrice, generateUniqueId, getDefaultTime } from
 import {
   flattenSchemeData,
   unflattenData,
+  unflattenDataNew,
   sendTypeOptionsMapping,
   projectSettlementTypeOptions,
   settlementTypeOptions,
@@ -1067,13 +1066,14 @@ const calcSchemeCostPrice = () => {
 
   form.value.schemeDTOList.forEach((key, index) => {
     const _current = schemeDTOListArray.find((item) => item.projectSchemeId === key.projectSchemeId)
-    const _cost = _current.goodsDTOList
+
+    const _cost = _current?_current.goodsDTOList
       .filter((item) => item.goodsNum > 0)
       .reduce(
         (sum, item) =>
           sum + item.goodsNum * item[sendTypeOptionsMapping.get(item.sendType)?.cost] * scaleFactor,
         0
-      )
+      ):0
     if (_cost > 0) {
       form.value.schemeDTOList[index].schemeCostPrice = parseFloat((_cost / scaleFactor).toFixed(2))
     }
@@ -1120,7 +1120,6 @@ const calcProjectTotalCostMoneyAndProjectGrossMargin = () => {
     return
   }
 
-  console.log(11111)
 
   const scaleFactor = 100 // 放大系数，避免精度丢失
   const projectSalesMoney = Number(form.value.projectSalesMoney) * scaleFactor
@@ -1421,14 +1420,14 @@ const beforeSubmitFormat = (needValidate) => {
       }
     }
   }
-
   if (Array.isArray(schemeDTOList) && schemeDTOList.length > 0) {
     if (Array.isArray(schemeDTOList)) {
-      formData.schemeDTOList = unflattenData(schemeDTOList)
+      formData.schemeDTOList =unflattenDataNew(unflattenData(schemeDTOList))
     }
   } else {
     formData.schemeDTOList = []
   }
+console.log(">>> schemeDTOList",unflattenData(schemeDTOList),formData.schemeDTOList)
 
   ;['addressUrl', 'operateUrl', 'otherUrl', 'salesUrl'].forEach((item) => {
     console.log('附件', item, form.value[item])
