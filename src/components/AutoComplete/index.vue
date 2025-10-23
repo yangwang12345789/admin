@@ -92,6 +92,7 @@ const queryBrandSearch = (queryString, cb) => {
   })
 }
 const onInput = (val) => {
+  selectId.value=undefined;
   emit('update:modelValue', val)
   emit('input', val)
   if (!val) {
@@ -99,25 +100,33 @@ const onInput = (val) => {
   }
 }
 const onClear = () => {
+  selectId.value=undefined;
   emit('update:modelValue', undefined)
   emit('select', {})
   emit('clear')
 }
+const selectId=ref()
 const onSelect = (val) => {
+
+  selectId.value=val;
   emit('select', val)
 }
 
 const onBlur = (e) => {
-  console.log('>>> blur', e.target.value)
   const value = e.target.value
+
   if (!value) {
     return
   }
+  if(!!selectId.value){
+    return
+  }
+
   try {
     const _filter = list.value.find(
       (item) =>
-        item[props.nameKey]?.toLowerCase() === value?.toLowerCase() ||
-        item[props.valueKey]?.toLowerCase() === value?.toLowerCase() ||
+        item[props.nameKey]?.toString()?.toLowerCase() === value?.toString()?.toLowerCase() ||
+        item[props.valueKey]?.toString()?.toLowerCase() === value?.toString()?.toLowerCase() ||
         `${item[props.valueKey]} - ${item[props.nameKey]}` === value
     )
     console.log('>>_filter', _filter)
@@ -130,7 +139,9 @@ const onBlur = (e) => {
     } else {
       emit('select', {})
     }
-  } catch (err) {}
+  } catch (err) {
+    console.log("err",err)
+  }
 }
 
 onMounted(() => {

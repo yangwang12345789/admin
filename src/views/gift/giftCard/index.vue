@@ -150,7 +150,7 @@
         v-model="dialogVisible"
         :data="dialogData"
         :type="type"
-        :title="type === 'add' ? '添加礼券模板' : tye === 'edit' ? '修改礼券模板' : '查看'"
+        :title="type === 'add' ? '添加礼券模板' : type === 'edit' ? '修改礼券模板' : '查看'"
         @onSubmit="onSubmitDetail"
       />
     </template>

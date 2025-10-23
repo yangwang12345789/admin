@@ -760,10 +760,11 @@ const onSelectPlatformName = (val) => {
 }
 
 const onSelectGoodsNoAndGoodsName = (val, index) => {
+
   form.value.coffeeCardDTOList[index] = {
     ...form.value.coffeeCardDTOList[index],
     mallGoodsId: val.mallGoodsId,
-    goodsNoAndGoodsName: val.goodsNo + ' - ' + val.goodsName,
+    goodsNoAndGoodsName: val.goodsNo?val.goodsNo + ' - ' + val.goodsName:'',
     cardCostPrice: val.oneCostPrice,
     cardShowPrice: val.mallGoodsPrice,
     cardSalesPrice: val.mallGoodsPrice

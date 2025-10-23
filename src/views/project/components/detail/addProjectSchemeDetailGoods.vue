@@ -11,7 +11,7 @@
     <el-table-column label="序号" type="index" align="center" prop="index" fixed="left">
       <template #default="scope">{{ scope.row.schemeIndex }} </template>
     </el-table-column>
-    <el-table-column label="项目ID" align="center" width="80" prop="projectSchemeId"  >
+    <el-table-column label="方案ID" align="center" width="80" prop="projectSchemeId"  >
       <template #default="scope">
         <template v-if="scope.row && String(scope.row.projectSchemeId).indexOf('id')===-1">
           {{scope.row.projectSchemeId}}
