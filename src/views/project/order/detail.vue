@@ -902,7 +902,7 @@ const calcProjectSalesMoneyTotal = () => {
 
   // 扁平化 schemeDTOList 并进行处理
   const schemeDTOListArray = unflattenData(form.value.schemeDTOList)
-  console.log('>>schemeDTOListArray', schemeDTOListArray)
+
 
   // 使用整数化运算避免精度问题
   const scaleFactor = 100 // 放大系数，避免浮动精度
@@ -1428,7 +1428,7 @@ const beforeSubmitFormat = (needValidate) => {
   } else {
     formData.schemeDTOList = []
   }
-console.log(">>> schemeDTOList",unflattenData(schemeDTOList),formData.schemeDTOList)
+
 
   ;['addressUrl', 'operateUrl', 'otherUrl', 'salesUrl'].forEach((item) => {
     console.log('附件', item, form.value[item])

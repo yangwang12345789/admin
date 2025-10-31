@@ -906,6 +906,8 @@ export const schemeColumnKey = [
 
 
 export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
+
+  if(flattenedData === null) return []
   return flattenedData.reduce((result, item) => {
     // 查找当前方案是否已经存在
     let scheme = result.find((s) => s.projectSchemeId === item.projectSchemeId)
@@ -930,6 +932,7 @@ export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
 
 
 export const unflattenDataNew = (flattenedData) => {
+  if(flattenedData === null) return []
  return flattenedData.map(item=>{
     return {...item,projectSchemeId:item.projectSchemeId.toString().indexOf('id')>-1?undefined:item.projectSchemeId,goodsDTOList:item.goodsDTOList.map(key=>{
       return {...key,projectSchemeId:key.projectSchemeId.toString().indexOf('id')>-1?undefined:key.projectSchemeId}
