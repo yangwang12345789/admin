@@ -379,7 +379,7 @@ export const spuTaxTypeOptions = [
   {
     value: 3,
     label: '免增值税',
-    spuTaxType: 9
+    spuTaxType: 0
   }
 ]
 export const spuTaxTypeOptionsMapping = new Map(

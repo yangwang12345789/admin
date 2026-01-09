@@ -73,6 +73,13 @@ export const columns = [
     options: []
   },
   {
+    name: 'projectNo',
+    label: '项目编号',
+    search: true,
+    searchType: 'input',
+    hidden: true
+  },
+  {
     name: 'exchangeGoodsNo',
     label: '兑换商品编码',
     search: true,
@@ -179,7 +186,6 @@ export const columns = [
     slot: true,
     minWidth: 100
   },
-
   {
     name: 'sendStatus',
     label: '物流状态',

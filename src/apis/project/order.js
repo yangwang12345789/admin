@@ -913,7 +913,7 @@ export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
     let scheme = result.find((s) => s.projectSchemeId === item.projectSchemeId)
 
     // 如果该方案不存在，则创建该方案对象
-    if (!scheme) {
+    if (!scheme || !item.goodsId) {
       scheme = {
         ...pick(item, schemeKey),
         goodsDTOList: []
@@ -923,14 +923,14 @@ export const unflattenData = (flattenedData, otherGoodsStrArray = []) => {
 
     // 将商品信息添加到该方案的 goodsDTOList 中
 
-    if (scheme.projectSchemeId)
+    if (scheme.projectSchemeId && !!item.goodsId)
       scheme.goodsDTOList.push(pick(item, [...goodsKey, ...otherGoodsStrArray]))
 
     return result
   }, [])
 }
 
-
+// 去掉前端创建的方案id
 export const unflattenDataNew = (flattenedData) => {
   if(flattenedData === null) return []
  return flattenedData.map(item=>{

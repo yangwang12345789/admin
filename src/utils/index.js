@@ -239,12 +239,10 @@ export const showMessage = (title, result = {}) => {
 }
 
 export const calcGoodsPrice = (value, spuTaxTypeValue, spuTaxType) => {
-  if (!spuTaxTypeValue && !spuTaxType) {
-    return 0
-  }
+
 
   // 获取税率类型
-  let _spuTaxType = spuTaxType || spuTaxTypeOptionsMapping.get(spuTaxTypeValue).spuTaxType
+  let _spuTaxType = (spuTaxTypeValue && spuTaxTypeOptionsMapping.get(spuTaxTypeValue).spuTaxType) ||  spuTaxType 
 
   // 先将所有涉及的小数放大为整数
   // 将 value 扩大 100 倍，1.13 扩大为 113

@@ -167,6 +167,7 @@ const submit = () => {
     'sendType'
   ])
   // 商品不可代发，发货类型只能是集采
+
   let addGoodsObj = {
     ...selectTableRow.value?.[0],
     ...originData,

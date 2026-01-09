@@ -105,6 +105,12 @@
           :formatter="showEmptyTable"
         />
         <el-table-column
+          prop="stockUnit"
+          label="基础单位"
+          align="center"
+          :formatter="showEmptyTable"
+        />
+        <el-table-column
           prop="warehouseName"
           label="默认仓库"
           align="center"

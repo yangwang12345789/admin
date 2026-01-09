@@ -650,16 +650,16 @@ const handleProjectGoodsDelete = (row, index) => {
 // 添加子商品或者编辑
 const onSubmitProjectEditGoods = (addGoodsObj) => {
   const { currentChildIndex } = selectGoodsDialogData.value
-
   if (currentGoodsType.value === 'add') {
     schemeDTOList.value.splice(currentChildIndex + 1, 0, addGoodsObj)
   } else if (currentGoodsType.value === 'edit') {
-    schemeDTOList.value[currentChildIndex] = addGoodsObj
+    schemeDTOList.value[currentChildIndex] = {...addGoodsObj}
   }
   schemeDTOList.value = [].concat(schemeDTOList.value)
   onUpdateValue()
   calcSchemeGoodsPrice()
 
+  console.log(">>>>schemeDTOList",schemeDTOList)
   nextTick(() => {
     emit('calcSchemeCostPrice')
     emit('calcBoxNominalCostPrice')
