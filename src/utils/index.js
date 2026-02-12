@@ -242,8 +242,9 @@ export const calcGoodsPrice = (value, spuTaxTypeValue, spuTaxType) => {
 
 
   // 获取税率类型
-  let _spuTaxType = (spuTaxTypeValue && spuTaxTypeOptionsMapping.get(spuTaxTypeValue).spuTaxType) ||  spuTaxType 
+  let _spuTaxType = spuTaxTypeValue ? spuTaxTypeOptionsMapping.get(spuTaxTypeValue).spuTaxType :  spuTaxType 
 
+  console.log(">>> _spuTaxType",spuTaxTypeValue && spuTaxTypeOptionsMapping.get(spuTaxTypeValue).spuTaxType)
   // 先将所有涉及的小数放大为整数
   // 将 value 扩大 100 倍，1.13 扩大为 113
   const valueInCents = value * 100
