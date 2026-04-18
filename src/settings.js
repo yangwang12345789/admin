@@ -24,4 +24,6 @@ const defaultSettings = {
   mode: 'vertical'
 }
 
+
+
 export default defaultSettings
